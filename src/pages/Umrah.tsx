@@ -151,36 +151,36 @@ export default function UmrahPage() {
                 whileHover={{ y: -6 }}
                 whileTap={{ scale: 0.98 }}
                 className={cn(
-                  "rounded-3xl sm:rounded-[3rem] p-7 sm:p-10 lg:p-12 border transition-all duration-500 flex flex-col relative overflow-hidden group",
+                  "rounded-3xl sm:rounded-[3rem] p-7 sm:p-10 lg:p-12 border transition-all duration-500 flex flex-col relative overflow-hidden group text-center md:text-left",
                   i === 1 ? 'bg-gradient-to-br from-[#0e3f6e] via-primary to-[#155a96] text-white shadow-2xl md:scale-105 z-10 border-primary' : 'bg-white text-primary border-gray-100 shadow-lg'
                 )}
               >
                 {i === 1 && (
-                  <div className="sm:absolute sm:top-6 sm:right-6 self-center sm:self-auto mb-4 sm:mb-0 bg-secondary text-white px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest shadow-sm">
+                  <div className="md:absolute md:top-6 md:right-6 self-center md:self-auto mb-4 md:mb-0 bg-secondary text-white px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest shadow-sm">
                     Most Chosen
                   </div>
                 )}
 
-                <div className="mb-7 sm:mb-8 text-center sm:text-left">
+                <div className="mb-7 sm:mb-8 text-center md:text-left">
                   <h3 className="text-2xl font-bold mb-2">{pkg.name}</h3>
                   <p className="text-lg font-bold mb-4 text-secondary">{pkg.price}</p>
-                  <div className={cn("flex items-center justify-center sm:justify-start gap-2 text-xs font-bold uppercase tracking-widest", i === 1 ? 'text-white/70' : 'text-gray-400')}>
+                  <div className={cn("flex items-center justify-center md:justify-start gap-2 text-xs font-bold uppercase tracking-widest", i === 1 ? 'text-white/70' : 'text-gray-400')}>
                     <Clock size={14} /> 10 Days Journey
                   </div>
                 </div>
 
-                <div className="space-y-4 sm:space-y-5 mb-8 sm:mb-9 flex-grow max-w-[240px] mx-auto sm:max-w-none w-full">
-                  <div className={cn("flex items-center gap-3.5 sm:gap-4 text-sm font-bold pb-4 border-b", i === 1 ? 'border-white/15' : 'border-gray-100')}>
+                <div className="space-y-4 sm:space-y-5 mb-8 sm:mb-9 flex-grow w-full">
+                  <div className={cn("flex items-center justify-center md:justify-start gap-3 text-sm font-bold pb-4 border-b", i === 1 ? 'border-white/15' : 'border-gray-100')}>
                     <Hotel size={18} className="text-secondary shrink-0" />
                     <span>{pkg.hotel}</span>
                   </div>
-                  <div className={cn("flex items-center gap-3.5 sm:gap-4 text-sm font-bold pb-4 border-b", i === 1 ? 'border-white/15' : 'border-gray-100')}>
+                  <div className={cn("flex items-center justify-center md:justify-start gap-3 text-sm font-bold pb-4 border-b", i === 1 ? 'border-white/15' : 'border-gray-100')}>
                     <MapPin size={18} className="text-secondary shrink-0" />
                     <span>{pkg.distance}</span>
                   </div>
                   <div className="space-y-3 pt-1">
                     {pkg.features.map((feat, j) => (
-                      <div key={j} className="flex items-center gap-3 text-sm">
+                      <div key={j} className="flex items-center justify-center md:justify-start gap-2.5 text-sm">
                         <Check size={16} className="text-secondary shrink-0" />
                         <span className={cn(i === 1 ? 'text-white/80' : 'text-gray-500')}>{feat}</span>
                       </div>
@@ -280,7 +280,7 @@ export default function UmrahPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center relative z-10">
               <Link to="/contact" className="btn-secondary px-10 py-4 sm:px-12 sm:py-5">Inquire Now</Link>
-              <a href="https://wa.me/971567717978" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold px-10 py-4 sm:px-12 sm:py-5 bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">
+              <a href="https://wa.me/971564010730" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold px-10 py-4 sm:px-12 sm:py-5 bg-white/10 border border-white/25 text-white hover:bg-white/20 transition-all">
                 WhatsApp Support
               </a>
             </div>

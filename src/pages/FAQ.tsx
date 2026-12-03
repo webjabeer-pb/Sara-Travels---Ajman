@@ -13,7 +13,7 @@ const faqCategories = [
     questions: [
       { question: "Where is SARA TRAVELS located?", answer: "We are located in Ajman, UAE. You can open our exact pin directly via Google Maps on the Contact page." },
       { question: "What are your business hours?", answer: "We are open from Monday to Saturday, 9:00 AM to 9:00 PM. We are closed on Sundays." },
-      { question: "How can I book a trip or visa service?", answer: "Simply send us an inquiry through our Contact page or reach out directly on WhatsApp (+971 56 771 7978), and our consultants will handle everything for you." },
+      { question: "How can I book a trip or visa service?", answer: "Simply send us an inquiry through our Contact page or reach out directly on WhatsApp (+971 56 401 0730), and our consultants will handle everything for you." },
     ]
   },
   {
@@ -233,7 +233,7 @@ export default function FAQPage() {
                     <Link to="/contact" className="btn-secondary px-8 py-4 text-sm text-center">
                       Contact Support
                     </Link>
-                    <a href="https://wa.me/971567717978" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold bg-white/15 text-white px-8 py-4 text-sm border border-white/25 hover:bg-white/25 transition-all">
+                    <a href="https://wa.me/971564010730" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold bg-white/15 text-white px-8 py-4 text-sm border border-white/25 hover:bg-white/25 transition-all">
                       WhatsApp Us
                     </a>
                   </div>

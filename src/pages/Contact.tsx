@@ -15,8 +15,8 @@ export default function ContactPage() {
   return (
     <PageWrapper>
       <SEO
-        title="Contact SARA TRAVELS Ajman | Call & WhatsApp +971 56 771 7978"
-        description="Contact SARA TRAVELS LLC in Ajman, UAE. Call or WhatsApp +971 56 771 7978 for flight tickets, UAE visit visas, Umrah & customized tour quotes."
+        title="Contact SARA TRAVELS Ajman | Call & WhatsApp +971 56 401 0730"
+        description="Contact SARA TRAVELS LLC in Ajman, UAE. Call or WhatsApp +971 56 401 0730 for flight tickets, UAE visit visas, Umrah & customized tour quotes."
         keywords="Contact Sara Travels, Sara Travels Ajman phone, Sara Travels WhatsApp, travel agency Ajman location"
         path="/contact"
         structuredData={{
@@ -80,11 +80,36 @@ export default function ContactPage() {
                 </h2>
               </div>
 
-              <div className="space-y-4 sm:space-y-8 mb-10 sm:mb-14">
+              <div className="space-y-3.5 sm:space-y-8 mb-10 sm:mb-14 bg-gradient-to-br from-sky-100/75 via-blue-50/70 to-orange-100/70 sm:bg-none p-4 sm:p-0 rounded-3xl sm:rounded-none border border-blue-200/70 sm:border-0 shadow-sm sm:shadow-none">
                 {[
-                  { icon: Phone, title: "Phone & WhatsApp", detail: "+971 56 771 7978", sub: "Available 24/7", href: "tel:+971567717978" },
-                  { icon: Mail, title: "Email", detail: "info@saratravels.com", sub: "Response within 12h", href: "mailto:info@saratravels.com" },
-                  { icon: MapPin, title: "Office Location", detail: "SARA TRAVELS LLC, Ajman", sub: "View on Google Maps →", href: "https://maps.app.goo.gl/uGQMnjdtXVWGrQYT9", external: true },
+                  {
+                    icon: Phone,
+                    title: "Phone & WhatsApp",
+                    detail: "+971 56 401 0730",
+                    sub: "General Inquiries · Available 24/7",
+                    href: "tel:+971564010730",
+                    mobileCard: "bg-gradient-to-br from-blue-100/90 via-sky-50 to-cyan-100/80 border-blue-200 sm:bg-none sm:bg-transparent sm:border-0",
+                    mobileIcon: "bg-gradient-to-br from-primary to-cyan-500 text-white sm:bg-none sm:bg-bg-light sm:text-primary"
+                  },
+                  {
+                    icon: Mail,
+                    title: "Email",
+                    detail: "saratravelsllc@gmail.com",
+                    sub: "Response within 12h",
+                    href: "mailto:saratravelsllc@gmail.com",
+                    mobileCard: "bg-gradient-to-br from-orange-100/90 via-amber-50 to-orange-100/80 border-orange-200 sm:bg-none sm:bg-transparent sm:border-0",
+                    mobileIcon: "bg-gradient-to-br from-secondary to-amber-500 text-white sm:bg-none sm:bg-bg-light sm:text-primary"
+                  },
+                  {
+                    icon: MapPin,
+                    title: "Office Location",
+                    detail: "SARA TRAVELS LLC, Ajman",
+                    sub: "View on Google Maps →",
+                    href: "https://maps.app.goo.gl/uGQMnjdtXVWGrQYT9",
+                    external: true,
+                    mobileCard: "bg-gradient-to-br from-emerald-100/90 via-teal-50 to-emerald-100/80 border-emerald-200 sm:bg-none sm:bg-transparent sm:border-0",
+                    mobileIcon: "bg-gradient-to-br from-emerald-500 to-teal-500 text-white sm:bg-none sm:bg-bg-light sm:text-primary"
+                  },
                 ].map((item, i) => (
                   <motion.a
                     key={i}
@@ -96,15 +121,15 @@ export default function ContactPage() {
                     viewport={{ once: true, amount: 0.15 }}
                     transition={{ delay: i * 0.08 }}
                     whileTap={{ scale: 0.98 }}
-                    className="flex flex-col sm:flex-row items-center sm:items-center text-center sm:text-left gap-3 sm:gap-6 group cursor-pointer p-5 sm:p-0 rounded-2xl bg-bg-light sm:bg-transparent border border-gray-100 sm:border-0 shadow-sm sm:shadow-none"
+                    className={`flex flex-col sm:flex-row items-center sm:items-center text-center sm:text-left gap-3 sm:gap-6 group cursor-pointer p-5 sm:p-0 rounded-2xl border shadow-sm sm:shadow-none ${item.mobileCard}`}
                   >
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white sm:bg-bg-light flex items-center justify-center text-primary group-hover:bg-secondary group-hover:text-white transition-all duration-300 shrink-0 shadow-sm sm:shadow-none">
+                    <div className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center group-hover:bg-secondary group-hover:text-white transition-all duration-300 shrink-0 shadow-sm sm:shadow-none ${item.mobileIcon}`}>
                       <item.icon size={22} />
                     </div>
                     <div>
-                      <h4 className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-gray-400 mb-0.5">{item.title}</h4>
+                      <h4 className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-gray-500 sm:text-gray-400 mb-0.5">{item.title}</h4>
                       <p className="text-base sm:text-xl font-bold text-primary group-hover:text-secondary transition-colors">{item.detail}</p>
-                      <p className="text-gray-400 text-[10px] font-bold uppercase tracking-widest mt-0.5">{item.sub}</p>
+                      <p className="text-gray-500 sm:text-gray-400 text-[10px] font-bold uppercase tracking-widest mt-0.5">{item.sub}</p>
                     </div>
                   </motion.a>
                 ))}
@@ -127,13 +152,13 @@ export default function ContactPage() {
                   </p>
                   <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4">
                     <a
-                      href="tel:+971567717978"
+                      href="tel:+971564010730"
                       className="inline-flex items-center justify-center gap-3 py-3.5 px-7 rounded-full font-semibold text-white bg-secondary hover:bg-white hover:text-primary border-2 border-secondary hover:border-white shadow-lg shadow-black/15 transition-all duration-300 hover:scale-105"
                     >
                       <Phone size={18} /> Call Now
                     </a>
                     <a
-                      href="https://wa.me/971567717978"
+                      href="https://wa.me/971564010730"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-3 py-3.5 px-7 rounded-full font-semibold text-white bg-[#25D366] hover:bg-white hover:text-[#128C7E] border-2 border-[#25D366] hover:border-white shadow-lg shadow-black/15 transition-all duration-300 hover:scale-105"
@@ -141,6 +166,63 @@ export default function ContactPage() {
                       <MessageCircle size={18} /> WhatsApp
                     </a>
                   </div>
+                </div>
+              </motion.div>
+
+              {/* Important Matters Priority Contact Card */}
+              <motion.div
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="mt-6 p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-orange-50/90 via-white to-amber-50/70 border border-orange-200/80 shadow-lg text-center lg:text-left"
+              >
+                <span className="inline-block text-[10px] font-bold uppercase tracking-widest text-secondary mb-1.5">
+                  Priority Desk
+                </span>
+                <h4 className="text-lg sm:text-xl font-bold text-primary mb-1.5">
+                  For Important Matters Only
+                </h4>
+                <p className="text-gray-500 text-xs sm:text-sm mb-5">
+                  Please use these direct numbers strictly for urgent or important matters.
+                </p>
+                <div className="space-y-3">
+                  {[
+                    { name: "Shameer", phone: "+971 56 771 7978", tel: "+971567717978", wa: "971567717978" },
+                    { name: "Ameer", phone: "+91 95446 76837", tel: "+919544676837", wa: "919544676837" },
+                  ].map((person) => (
+                    <div
+                      key={person.name}
+                      className="flex flex-col sm:flex-row items-center justify-between gap-2.5 p-3.5 rounded-2xl bg-white border border-orange-100 shadow-xs"
+                    >
+                      <div className="text-center sm:text-left">
+                        <p className="text-xs font-bold uppercase tracking-wider text-secondary">{person.name}</p>
+                        <a
+                          href={`tel:${person.tel}`}
+                          className="text-sm sm:text-base font-bold text-primary hover:text-secondary transition-colors"
+                        >
+                          {person.phone}
+                        </a>
+                      </div>
+                      <div className="flex items-center gap-2 shrink-0">
+                        <a
+                          href={`tel:${person.tel}`}
+                          aria-label={`Call ${person.name}`}
+                          className="min-h-[40px] px-3.5 rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
+                        >
+                          <Phone size={13} /> Call
+                        </a>
+                        <a
+                          href={`https://wa.me/${person.wa}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`WhatsApp ${person.name}`}
+                          className="min-h-[40px] px-3.5 rounded-full bg-[#25D366]/15 text-emerald-700 hover:bg-[#25D366] hover:text-white text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
+                        >
+                          <MessageCircle size={13} /> WhatsApp
+                        </a>
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </motion.div>
             </div>
@@ -177,7 +259,7 @@ export default function ContactPage() {
                       <input
                         required
                         type="tel"
-                        placeholder="+971 56 771 7978"
+                        placeholder="+971 56 401 0730"
                         className="w-full px-5 sm:px-7 py-3.5 sm:py-4 rounded-2xl sm:rounded-full bg-white border border-gray-200 focus:border-secondary outline-none transition-all text-base sm:text-sm text-primary"
                       />
                     </div>

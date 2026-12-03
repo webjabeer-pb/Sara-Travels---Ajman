@@ -281,7 +281,7 @@ export default function VisaPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center relative z-10">
               <Link to="/contact" className="btn-primary px-10 py-4 sm:px-12 sm:py-5">Apply Now</Link>
-              <a href="https://wa.me/971567717978" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold px-10 py-4 sm:px-12 sm:py-5 bg-white border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all">
+              <a href="https://wa.me/971564010730" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full font-semibold px-10 py-4 sm:px-12 sm:py-5 bg-white border-2 border-primary text-primary hover:bg-primary hover:text-white transition-all">
                 WhatsApp Support
               </a>
             </div>

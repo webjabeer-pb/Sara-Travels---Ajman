@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 export default function WhatsAppButton() {
   return (
     <motion.a
-      href="https://wa.me/971567717978"
+      href="https://wa.me/971564010730"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

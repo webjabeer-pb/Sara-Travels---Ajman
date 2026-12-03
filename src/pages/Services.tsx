@@ -10,7 +10,7 @@ const services = [
     title: "Flight Ticket Booking",
     desc: "We provide affordable flight tickets for all destinations worldwide. Our partnerships with leading airlines allow us to offer competitive prices.",
     features: ["Global Airlines", "Best Deals", "Flexible Options", "24/7 Support"],
-    cardBg: "from-blue-50/80 via-white to-sky-50/70 border-blue-100",
+    cardBg: "from-blue-200/85 via-sky-100 to-blue-200/90 border-blue-300 sm:from-blue-50/80 sm:via-white sm:to-sky-50/70 sm:border-blue-100",
     iconBg: "from-blue-600 to-cyan-500"
   },
   {
@@ -18,7 +18,7 @@ const services = [
     title: "UAE Visit Visa",
     desc: "We handle complete visa processing with quick approvals and minimal documentation requirements for 30 and 60 days.",
     features: ["30/60 Days", "Fast Processing", "Quick Approval", "Minimal Docs"],
-    cardBg: "from-orange-50/80 via-white to-amber-50/70 border-orange-100",
+    cardBg: "from-orange-200/85 via-amber-100 to-orange-200/90 border-orange-300 sm:from-orange-50/80 sm:via-white sm:to-amber-50/70 sm:border-orange-100",
     iconBg: "from-orange-500 to-amber-500"
   },
   {
@@ -26,7 +26,7 @@ const services = [
     title: "UAE Visa Change",
     desc: "Our visa change services are fast and convenient, helping you extend your stay without stress via A2A or In-country.",
     features: ["Quick Extension", "In-country Change", "A2A Service", "Hassle-Free"],
-    cardBg: "from-emerald-50/80 via-white to-teal-50/70 border-emerald-100",
+    cardBg: "from-emerald-200/85 via-teal-100 to-emerald-200/90 border-emerald-300 sm:from-emerald-50/80 sm:via-white sm:to-teal-50/70 sm:border-emerald-100",
     iconBg: "from-emerald-500 to-teal-500"
   },
   {
@@ -34,7 +34,7 @@ const services = [
     title: "Umrah Packages",
     desc: "We provide complete Umrah travel arrangements including visa, accommodation, and transportation for a peaceful journey.",
     features: ["Visa Included", "Haram Proximity", "Transportation", "Guided Support"],
-    cardBg: "from-teal-50/80 via-white to-cyan-50/70 border-teal-100",
+    cardBg: "from-teal-200/85 via-cyan-100 to-teal-200/90 border-teal-300 sm:from-teal-50/80 sm:via-white sm:to-cyan-50/70 sm:border-teal-100",
     iconBg: "from-teal-600 to-emerald-500"
   },
   {
@@ -42,7 +42,7 @@ const services = [
     title: "Tour Packages",
     desc: "Explore global destinations with our customized tour packages designed for comfort and enjoyment.",
     features: ["Customized Plans", "Local Experts", "Budget Friendly", "All-Inclusive"],
-    cardBg: "from-violet-50/80 via-white to-fuchsia-50/70 border-violet-100",
+    cardBg: "from-violet-200/85 via-purple-100 to-fuchsia-200/80 border-violet-300 sm:from-violet-50/80 sm:via-white sm:to-fuchsia-50/70 sm:border-violet-100",
     iconBg: "from-violet-600 to-fuchsia-500"
   },
   {
@@ -50,7 +50,7 @@ const services = [
     title: "Hotel Booking",
     desc: "We offer a wide range of hotel options worldwide to suit your budget and preferences with instant confirmation.",
     features: ["Best Options", "Global Reach", "Affordable Rates", "Comfort Guaranteed"],
-    cardBg: "from-rose-50/80 via-white to-pink-50/70 border-rose-100",
+    cardBg: "from-rose-200/85 via-pink-100 to-rose-200/90 border-rose-300 sm:from-rose-50/80 sm:via-white sm:to-pink-50/70 sm:border-rose-100",
     iconBg: "from-rose-500 to-pink-500"
   },
   {
@@ -58,7 +58,7 @@ const services = [
     title: "Holiday Packages",
     desc: "We design personalized holiday packages that match your travel goals and budget for families and couples.",
     features: ["Tailored Plans", "Family Friendly", "Honeymoon Specials", "Group Tours"],
-    cardBg: "from-indigo-50/80 via-white to-blue-50/70 border-indigo-100",
+    cardBg: "from-indigo-200/85 via-blue-100 to-indigo-200/90 border-indigo-300 sm:from-indigo-50/80 sm:via-white sm:to-blue-50/70 sm:border-indigo-100",
     iconBg: "from-indigo-600 to-blue-500"
   },
   {
@@ -66,7 +66,7 @@ const services = [
     title: "Dummy Booking",
     desc: "Quick and reliable dummy bookings for visa application purposes, verifiable and delivered instantly.",
     features: ["Verifiable", "Instant Delivery", "Visa Support", "Reliable"],
-    cardBg: "from-amber-50/80 via-white to-yellow-50/70 border-amber-100",
+    cardBg: "from-amber-200/85 via-yellow-100 to-amber-200/90 border-amber-300 sm:from-amber-50/80 sm:via-white sm:to-yellow-50/70 sm:border-amber-100",
     iconBg: "from-amber-500 to-orange-500"
   },
 ];
@@ -139,7 +139,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Services Grid */}
-      <section className="section-padding bg-white">
+      <section className="section-padding bg-slate-200/80 sm:bg-white">
         <div className="container-custom">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-8">
             {services.map((s, i) => (
@@ -151,17 +151,17 @@ export default function ServicesPage() {
                 transition={{ delay: i * 0.05 }}
                 whileHover={{ y: -6 }}
                 whileTap={{ scale: 0.98 }}
-                className={`group p-7 sm:p-8 rounded-3xl sm:rounded-[2.5rem] bg-gradient-to-br ${s.cardBg} border hover:shadow-2xl transition-all duration-500 flex flex-col justify-between text-center sm:text-left`}
+                className={`group p-7 sm:p-8 rounded-3xl sm:rounded-[2.5rem] bg-gradient-to-br ${s.cardBg} border shadow-md sm:shadow-none hover:shadow-2xl transition-all duration-500 flex flex-col justify-between text-center sm:text-left`}
               >
                 <div>
                   <div className={`w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br ${s.iconBg} flex items-center justify-center mx-auto sm:mx-0 mb-6 sm:mb-8 text-white shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-500`}>
                     <s.icon size={28} />
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-primary mb-3 sm:mb-4">{s.title}</h3>
-                  <p className="text-gray-600 mb-6 text-sm leading-relaxed">{s.desc}</p>
+                  <p className="text-gray-700 sm:text-gray-600 mb-6 text-sm leading-relaxed">{s.desc}</p>
                   <ul className="space-y-2.5 mb-7 inline-flex flex-col items-start mx-auto sm:mx-0">
                     {s.features.map((f, j) => (
-                      <li key={j} className="flex items-center gap-2 text-xs font-bold text-gray-500 uppercase tracking-wider">
+                      <li key={j} className="flex items-center gap-2 text-xs font-bold text-gray-600 sm:text-gray-500 uppercase tracking-wider">
                         <Check size={14} className="text-secondary shrink-0" /> {f}
                       </li>
                     ))}
@@ -169,7 +169,7 @@ export default function ServicesPage() {
                 </div>
                 <Link
                   to="/contact"
-                  className="text-primary font-bold text-sm inline-flex items-center justify-center sm:justify-start gap-2 hover:text-secondary transition-colors min-h-[44px] px-5 sm:px-0 rounded-full sm:rounded-none bg-white/80 sm:bg-transparent border border-primary/10 sm:border-0 shadow-sm sm:shadow-none mx-auto sm:mx-0"
+                  className="text-primary font-bold text-sm inline-flex items-center justify-center sm:justify-start gap-2 hover:text-secondary transition-colors min-h-[44px] px-5 sm:px-0 rounded-full sm:rounded-none bg-white sm:bg-transparent border border-primary/15 sm:border-0 shadow-sm sm:shadow-none mx-auto sm:mx-0"
                 >
                   Inquire Now <ArrowRight size={16} />
                 </Link>

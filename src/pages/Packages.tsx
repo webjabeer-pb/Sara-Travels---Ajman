@@ -332,7 +332,7 @@ export default function PackagesPage() {
                   {customSent && (
                     <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium flex items-center gap-2">
                       <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-                      Thank you! Our team will contact you shortly or reach us on WhatsApp (+971 56 771 7978).
+                      Thank you! Our team will contact you shortly or reach us on WhatsApp (+971 56 401 0730).
                     </div>
                   )}
                 </form>

@@ -110,10 +110,10 @@ const Home = () => {
   ];
 
   const partners = [
-    { name: 'Airbnb', color: 'hover:text-rose-500' },
-    { name: 'Booking.com', color: 'hover:text-blue-600' },
-    { name: 'Trivago', color: 'hover:text-orange-500' },
-    { name: 'Expedia', color: 'hover:text-indigo-600' },
+    { name: 'Airbnb', color: 'hover:text-rose-500', mobileColor: 'text-rose-500/85 border-rose-100 bg-rose-50/60' },
+    { name: 'Booking.com', color: 'hover:text-blue-600', mobileColor: 'text-blue-600/85 border-blue-100 bg-blue-50/60' },
+    { name: 'Trivago', color: 'hover:text-orange-500', mobileColor: 'text-orange-500/85 border-orange-100 bg-orange-50/60' },
+    { name: 'Expedia', color: 'hover:text-indigo-600', mobileColor: 'text-indigo-600/85 border-indigo-100 bg-indigo-50/60' },
   ];
 
   return (
@@ -468,7 +468,33 @@ const Home = () => {
             <p className="text-primary/40 font-black text-[11px] sm:text-xs uppercase tracking-[0.35em] sm:tracking-[0.5em] text-center">
               Trusted By Industry Leaders
             </p>
-            <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center lg:justify-between gap-7 sm:gap-14 w-full text-center">
+
+            {/* Mobile Continuous Horizontal Slide Animation */}
+            <div className="sm:hidden w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+              <motion.div
+                animate={{ x: ['0%', '-50%'] }}
+                transition={{ duration: 12, repeat: Infinity, ease: 'linear' }}
+                className="flex w-max items-center"
+              >
+                {[0, 1].map((trackIndex) => (
+                  <div key={trackIndex} className="flex items-center gap-4 pr-4 shrink-0">
+                    {partners.map((partner) => (
+                      <div
+                        key={`${trackIndex}-${partner.name}`}
+                        className={`px-5 py-2.5 rounded-2xl border shadow-xs ${partner.mobileColor} shrink-0`}
+                      >
+                        <span className="text-lg font-black tracking-tight whitespace-nowrap">
+                          {partner.name}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </motion.div>
+            </div>
+
+            {/* Tablet & Desktop Layout */}
+            <div className="hidden sm:flex flex-wrap items-center justify-center lg:justify-between gap-14 w-full text-center">
               {partners.map((partner, i) => (
                 <motion.div
                   key={partner.name}
@@ -479,7 +505,7 @@ const Home = () => {
                   whileHover={{ scale: 1.08 }}
                   className="opacity-65 hover:opacity-100 transition-all duration-300 cursor-pointer"
                 >
-                  <span className={`text-xl sm:text-2xl lg:text-3xl font-black text-gray-500 ${partner.color} transition-colors duration-300`}>
+                  <span className={`text-2xl lg:text-3xl font-black text-gray-500 ${partner.color} transition-colors duration-300`}>
                     {partner.name}
                   </span>
                 </motion.div>

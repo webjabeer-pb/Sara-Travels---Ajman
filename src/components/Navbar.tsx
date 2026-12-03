@@ -117,16 +117,16 @@ export default function Navbar() {
   return (
     <header className="fixed top-0 left-0 w-full z-50">
       {/* Top Bar (Desktop) */}
-      <div className="hidden md:block bg-primary py-2 text-white/90 text-xs">
+      <div className="hidden md:block bg-[#08223e] border-b border-white/10 py-2 text-white/90 text-xs">
         <div className="container-custom flex justify-between items-center">
           <div className="flex items-center gap-6">
-            <a href="tel:+971567717978" className="flex items-center gap-2 hover:text-secondary transition-colors">
+            <a href="tel:+971564010730" className="flex items-center gap-2 hover:text-secondary transition-colors">
               <Phone size={14} className="text-secondary" />
-              <span>+971 56 771 7978</span>
+              <span>+971 56 401 0730</span>
             </a>
-            <a href="mailto:info@saratravels.com" className="flex items-center gap-2 hover:text-secondary transition-colors">
+            <a href="mailto:saratravelsllc@gmail.com" className="flex items-center gap-2 hover:text-secondary transition-colors">
               <Mail size={14} className="text-secondary" />
-              <span>info@saratravels.com</span>
+              <span>saratravelsllc@gmail.com</span>
             </a>
           </div>
           <div className="flex items-center gap-4">
@@ -151,27 +151,29 @@ export default function Navbar() {
       {/* Main Nav */}
       <nav
         aria-label="Primary Navigation"
-        className={`relative transition-all duration-300 ${
+        className={`relative transition-all duration-300 bg-gradient-to-r from-[#0b2d52] via-[#145591] to-[#1e73be] ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-lg shadow-lg shadow-slate-900/5'
-            : 'bg-white/95 backdrop-blur-md border-b border-gray-100/80'
+            ? 'shadow-xl shadow-[#0b2d52]/25'
+            : 'border-b border-white/15 shadow-lg shadow-[#0b2d52]/15'
         }`}
       >
         {/* Subtle animated accent line */}
         <motion.div
           animate={{ backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'] }}
           transition={{ duration: 8, repeat: Infinity, ease: 'linear' }}
-          className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-primary via-secondary to-cyan-500 bg-[length:200%_auto] opacity-80"
+          className="absolute bottom-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-secondary via-amber-300 to-cyan-300 bg-[length:200%_auto] opacity-90"
         />
 
-        <div className="container-custom h-[70px] sm:h-[76px] lg:h-auto lg:py-3 flex items-center justify-between gap-3">
-          {/* Transparent Golden-Orange & Teal Logo */}
-          <Link to="/" className="flex items-center group shrink-0 py-1 ml-3 sm:ml-4 lg:ml-6 xl:ml-8">
-            <img
-              src="/assets/sara-logo-header.png"
-              alt="SARA TRAVELS"
-              className="h-12 sm:h-14 w-auto object-contain object-left group-hover:scale-[1.03] transition-transform duration-300"
-            />
+        <div className="container-custom h-[84px] sm:h-[90px] lg:h-auto lg:py-4 flex items-center justify-between gap-3">
+          {/* Exact Footer/Attached Transparent Logo */}
+          <Link to="/" className="flex items-center group shrink-0 py-1 ml-2 sm:ml-4 lg:ml-6 xl:ml-8">
+            <div className="w-[114px] h-[56px] sm:w-[128px] sm:h-[62px] overflow-hidden flex items-center justify-center">
+              <img
+                src="/assets/aistudio/WhatsApp_Image_2026-11-26_at_2.02_c5a43ed9_c5a43ed9.png"
+                alt="SARA TRAVELS"
+                className="w-[144px] h-[144px] sm:w-[160px] sm:h-[160px] max-w-none shrink-0 translate-y-[2.7%] object-contain group-hover:scale-[1.03] transition-transform duration-300"
+              />
+            </div>
           </Link>
 
           {/* Desktop Links */}
@@ -183,7 +185,7 @@ export default function Navbar() {
                   key={link.name}
                   to={link.href}
                   className={`text-sm font-semibold uppercase tracking-wider transition-all relative group whitespace-nowrap shrink-0 ${
-                    isActive ? 'text-primary' : 'text-gray-600 hover:text-primary'
+                    isActive ? 'text-secondary' : 'text-white/90 hover:text-white'
                   }`}
                 >
                   {link.name}
@@ -203,11 +205,14 @@ export default function Navbar() {
               type="button"
               aria-label="Quick search pages"
               onClick={() => setIsSearchOpen((prev) => !prev)}
-              className="p-2.5 rounded-full text-gray-500 hover:text-primary hover:bg-primary/5 transition-colors"
+              className="p-2.5 rounded-full text-white/85 hover:text-white hover:bg-white/10 transition-colors"
             >
               {isSearchOpen ? <X size={20} /> : <Search size={20} />}
             </button>
-            <Link to="/contact" className="btn-primary !py-2.5 !px-6 text-sm whitespace-nowrap shrink-0">
+            <Link
+              to="/contact"
+              className="inline-flex items-center justify-center rounded-full font-semibold text-white bg-gradient-to-r from-secondary to-amber-500 hover:brightness-110 transition-all duration-300 shadow-lg shadow-black/20 py-2.5 px-6 text-sm whitespace-nowrap shrink-0"
+            >
               Book Now
             </Link>
 
@@ -254,9 +259,9 @@ export default function Navbar() {
           <div className="flex lg:hidden items-center gap-2.5 shrink-0">
             <motion.a
               whileTap={{ scale: 0.94 }}
-              href="tel:+971567717978"
+              href="tel:+971564010730"
               aria-label="Call SARA TRAVELS"
-              className="min-h-[44px] px-3.5 rounded-full border border-slate-200/90 bg-slate-50/90 text-primary hover:bg-primary hover:text-white hover:border-primary transition-colors inline-flex items-center justify-center gap-1.5 shadow-xs"
+              className="min-h-[44px] px-3.5 rounded-full border border-white/25 bg-white/15 backdrop-blur-md text-white hover:bg-white/25 transition-colors inline-flex items-center justify-center gap-1.5 shadow-sm"
             >
               <Phone size={15} className="text-secondary shrink-0" />
               <span className="text-xs font-bold tracking-wide">Call</span>
@@ -268,7 +273,7 @@ export default function Navbar() {
               aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
               aria-expanded={isMobileMenuOpen}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="h-11 w-11 rounded-full bg-gradient-to-br from-primary to-[#155a96] text-white shadow-md shadow-primary/20 flex items-center justify-center"
+              className="h-11 w-11 rounded-full bg-gradient-to-br from-secondary to-amber-500 text-white shadow-md shadow-black/20 flex items-center justify-center"
             >
               <div className="w-5 h-3.5 flex flex-col justify-between items-end relative">
                 <motion.span
@@ -279,7 +284,7 @@ export default function Navbar() {
                 <motion.span
                   animate={isMobileMenuOpen ? { opacity: 0, x: -8 } : { opacity: 1, x: 0 }}
                   transition={{ duration: 0.2 }}
-                  className="w-3.5 h-0.5 bg-secondary rounded-full block"
+                  className="w-3.5 h-0.5 bg-white/90 rounded-full block"
                 />
                 <motion.span
                   animate={isMobileMenuOpen ? { rotate: -45, y: -6, width: '20px' } : { rotate: 0, y: 0, width: '20px' }}
@@ -315,19 +320,21 @@ export default function Navbar() {
               className="fixed inset-y-0 right-0 w-[86vw] max-w-[360px] bg-white shadow-2xl flex flex-col justify-between overflow-hidden"
             >
               {/* Drawer Header */}
-              <div className="px-5 h-[70px] border-b border-gray-100 flex items-center justify-between shrink-0">
+              <div className="px-5 h-[84px] bg-gradient-to-r from-[#0b2d52] via-[#145591] to-[#1e73be] border-b border-white/15 flex items-center justify-between shrink-0">
                 <Link to="/" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center">
-                  <img
-                    src="/assets/sara-logo-header.png"
-                    alt="SARA TRAVELS"
-                    className="h-11 w-auto object-contain object-left"
-                  />
+                  <div className="w-[112px] h-[54px] overflow-hidden flex items-center justify-center">
+                    <img
+                      src="/assets/aistudio/WhatsApp_Image_2026-11-26_at_2.02_c5a43ed9_c5a43ed9.png"
+                      alt="SARA TRAVELS"
+                      className="w-[140px] h-[140px] max-w-none shrink-0 translate-y-[2.7%] object-contain"
+                    />
+                  </div>
                 </Link>
                 <button
                   type="button"
                   aria-label="Close navigation drawer"
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="w-11 h-11 rounded-full bg-slate-100 text-gray-600 hover:bg-primary hover:text-white flex items-center justify-center transition-colors"
+                  className="w-11 h-11 rounded-full bg-white/15 border border-white/25 text-white hover:bg-secondary hover:border-secondary flex items-center justify-center transition-colors"
                 >
                   <X size={20} />
                 </button>
@@ -403,13 +410,13 @@ export default function Navbar() {
                 </div>
                 <div className="grid grid-cols-2 gap-2.5">
                   <a
-                    href="tel:+971567717978"
+                    href="tel:+971564010730"
                     className="min-h-[44px] rounded-xl bg-white border border-gray-200 text-primary font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform"
                   >
                     <Phone size={15} className="text-secondary" /> Call Now
                   </a>
                   <a
-                    href="https://wa.me/971567717978"
+                    href="https://wa.me/971564010730"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="min-h-[44px] rounded-xl bg-[#25D366] text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform"

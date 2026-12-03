@@ -50,7 +50,7 @@ export default function BookingPopup({ isOpen, onClose }: BookingPopupProps) {
                   <label className="text-sm font-bold text-gray-700 ml-1">Phone Number</label>
                   <input
                     type="tel"
-                    placeholder="+971 56 771 7978"
+                    placeholder="+971 56 401 0730"
                     className="w-full px-6 py-3.5 rounded-2xl bg-gray-50 border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all"
                   />
                 </div>

@@ -46,7 +46,7 @@ export default function Footer() {
               {[
                 { Icon: Facebook, href: "https://www.instagram.com/saratravelsuae?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==", label: "Facebook" },
                 { Icon: Instagram, href: "https://www.instagram.com/saratravelsuae?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==", label: "Instagram" },
-                { Icon: Twitter, href: "https://wa.me/971567717978", label: "Twitter" },
+                { Icon: Twitter, href: "https://wa.me/971564010730", label: "WhatsApp" },
                 { Icon: Youtube, href: "https://maps.app.goo.gl/uGQMnjdtXVWGrQYT9", label: "Location" }
               ].map(({ Icon, href, label }, i) => (
                 <a
@@ -113,9 +113,18 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold mb-1">Call &amp; WhatsApp</p>
-                  <a href="tel:+971567717978" className="text-gray-400 hover:text-secondary transition-colors text-sm">
-                    +971 56 771 7978
+                  <a href="tel:+971564010730" className="text-gray-300 hover:text-secondary transition-colors text-sm font-medium block">
+                    +971 56 401 0730
                   </a>
+                  <p className="text-[11px] text-gray-500 mt-1.5 font-medium">Important Matters Only:</p>
+                  <div className="text-xs text-gray-400 space-y-0.5 mt-0.5">
+                    <a href="tel:+971567717978" className="hover:text-secondary transition-colors block">
+                      Shameer: +971 56 771 7978
+                    </a>
+                    <a href="tel:+919544676837" className="hover:text-secondary transition-colors block">
+                      Ameer: +91 95446 76837
+                    </a>
+                  </div>
                 </div>
               </li>
               <li className="flex flex-col sm:flex-row items-center sm:items-start gap-2.5 sm:gap-4">
@@ -124,8 +133,8 @@ export default function Footer() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold mb-1">Email Us</p>
-                  <a href="mailto:info@saratravels.com" className="text-gray-400 hover:text-secondary transition-colors text-sm">
-                    info@saratravels.com
+                  <a href="mailto:saratravelsllc@gmail.com" className="text-gray-400 hover:text-secondary transition-colors text-sm">
+                    saratravelsllc@gmail.com
                   </a>
                 </div>
               </li>
